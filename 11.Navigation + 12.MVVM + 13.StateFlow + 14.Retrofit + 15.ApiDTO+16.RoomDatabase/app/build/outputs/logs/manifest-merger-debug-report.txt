@@ -1,0 +1,422 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:2:1-18:12
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:2:1-18:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fdd7f7cd39b5510503d093c064d2ddd2/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/30d8a27c0e33a25bce84c6db5ab3cb5e/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/7391384816652bd56e047b282e3bb463/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/50c63483442ea31ef27af18739c7a8a3/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/c9a8c433d018c7e8a2499630f4f17581/transformed/material/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4b7afd5d91d46f1f094820166c31bad4/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/02e007ea767b414a2b327ac2db22478b/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/78da0da7dc14da0a2740315e081ea2da/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8d0159cdd7070d9fa580b818a501007c/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fd9b1b180b1de20463c671f13e52d8ac/transformed/foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b2d05ab2e82b55bf287546b61d7db259/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a4fdbd15f1688720fe30ca84acb4ef0c/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d0842aa57c35717e7bb102c3bffff470/transformed/ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d76032afddc2ed47e25dd9ff62cd14d0/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/260974b4634e75e8d1649810dfe015a0/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/55e26fa9fb178ff79c8a29125b390ac7/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/149c9d4b71d650c09fcc6e05d1661ed4/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e16275b76ffcc21502deab17174185b1/transformed/navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/507746f06cb2e2181b3f78e3ea07b141/transformed/navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0419fc1751a5e78ef3b5557ac49e3c14/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfb3fd9a31843608b1367e3158180cb8/transformed/runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a0eccfb5da12db8aeeb889322bb705f0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8555a3d0aecf05d159b0be25c64086ae/transformed/core-ktx-1.16.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4dd9a0048f1dce00659a44b092da5b11/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.6.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/854c99e91263f575137d99ac3766d9e4/transformed/transition-1.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/32005df6a6f0507951668f10b422c2e4/transformed/window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b5781b1a6428a889b7dfece52dacc468/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/058604c827625834b03f3f0372f24cbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/24ac2718a1ea9a3157453f26afde6d36/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/170b2e896bdb0c53a9ab60dd12bb7151/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b1b40e14d6a532a1dc334030c410a760/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/decdcf5371846c64e940e11a30b664b8/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1c588c4a24c7404408db67bc45efa16a/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cf6547fd426290eba981417f956d1012/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/dee05d16efb8eff8d38b846a5750d1ba/transformed/lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/28539ee9acf24d97f841ddf19006dfde/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/39a045cc1d166256702cac4fe41f9fa6/transformed/lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/6bfb9d09070cfcd862326f81f04b1d68/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82139d6b3e32d271910e4021e89a4729/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cc02ed3681471de988f6b55e9cebdfdb/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ea3f3c1572846904415360a14a6f8c26/transformed/savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/feedbfeb57e7860b9ea394b130e75cc6/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b3e300b22b2bb771e20cd18d19cc5946/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/71cf274b970eca27052402de3aa9f148/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/84fbd39bbda6e7dd3ded00f239524bb9/transformed/lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82d4290e0bbba3116282438df45cfa8e/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a883e49aabbc8a0e5d436b4c2345af96/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/61ad4979fcd99ea3be56c3a3d7ed311b/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfa2590c7144f54a74fd43df93872902/transformed/ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4335f680f53e46fd03169680f3b44b48/transformed/activity-ktx-1.12.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/435422afc9bdbcf86e9a10df3f5271e4/transformed/activity-1.12.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bad6035eaa66358f0121958fc5d1136e/transformed/activity-compose-1.12.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/31b01b9f52caf00979138cecd0edb08a/transformed/room-ktx-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/458ce4fb15f96d53f76e99525d06576e/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:2:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b384e92dd3e01851aeb0e7506daae18f/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/462b138cb8a2d7acecf4376b66ef2cbb/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/74b5236d10dd212c927643b53a43a44e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/debfa0b5afa14b09968b7cb5b9260717/transformed/sqlite-framework/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0956ed7c516e3ce0a0155e127e264b45/transformed/sqlite/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1b75c40291c614407ebcb738490f350e/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cd716b51c9d188d6fc91613f75387bac/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bdf36297e91ae1fbb65fce5bb069bfdb/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82ad9b332a5ca1540a8e3d3eca2a52eb/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e81365bcb9b97700d3af6b102789ca6f/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:3:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:8:5-67
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:3:22-64
+application
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:5:5-17:19
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:5:5-17:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:10:5-20:19
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:10:5-20:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/74b5236d10dd212c927643b53a43a44e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/74b5236d10dd212c927643b53a43a44e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:8:9-35
+	android:label
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:7:9-36
+	android:allowBackup
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:6:9-35
+activity#com.example.employeehub.MainActivity
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:9:9-16:20
+	android:exported
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:13:17-69
+	android:name
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:14:17-77
+	android:name
+		ADDED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fdd7f7cd39b5510503d093c064d2ddd2/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fdd7f7cd39b5510503d093c064d2ddd2/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/30d8a27c0e33a25bce84c6db5ab3cb5e/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/30d8a27c0e33a25bce84c6db5ab3cb5e/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/7391384816652bd56e047b282e3bb463/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/7391384816652bd56e047b282e3bb463/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/50c63483442ea31ef27af18739c7a8a3/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/50c63483442ea31ef27af18739c7a8a3/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/c9a8c433d018c7e8a2499630f4f17581/transformed/material/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/c9a8c433d018c7e8a2499630f4f17581/transformed/material/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4b7afd5d91d46f1f094820166c31bad4/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4b7afd5d91d46f1f094820166c31bad4/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/02e007ea767b414a2b327ac2db22478b/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/02e007ea767b414a2b327ac2db22478b/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/78da0da7dc14da0a2740315e081ea2da/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/78da0da7dc14da0a2740315e081ea2da/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8d0159cdd7070d9fa580b818a501007c/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8d0159cdd7070d9fa580b818a501007c/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fd9b1b180b1de20463c671f13e52d8ac/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/fd9b1b180b1de20463c671f13e52d8ac/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b2d05ab2e82b55bf287546b61d7db259/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b2d05ab2e82b55bf287546b61d7db259/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a4fdbd15f1688720fe30ca84acb4ef0c/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a4fdbd15f1688720fe30ca84acb4ef0c/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d0842aa57c35717e7bb102c3bffff470/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d0842aa57c35717e7bb102c3bffff470/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d76032afddc2ed47e25dd9ff62cd14d0/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/d76032afddc2ed47e25dd9ff62cd14d0/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/260974b4634e75e8d1649810dfe015a0/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/260974b4634e75e8d1649810dfe015a0/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/55e26fa9fb178ff79c8a29125b390ac7/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/55e26fa9fb178ff79c8a29125b390ac7/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/149c9d4b71d650c09fcc6e05d1661ed4/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/149c9d4b71d650c09fcc6e05d1661ed4/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e16275b76ffcc21502deab17174185b1/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e16275b76ffcc21502deab17174185b1/transformed/navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/507746f06cb2e2181b3f78e3ea07b141/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/507746f06cb2e2181b3f78e3ea07b141/transformed/navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0419fc1751a5e78ef3b5557ac49e3c14/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0419fc1751a5e78ef3b5557ac49e3c14/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfb3fd9a31843608b1367e3158180cb8/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfb3fd9a31843608b1367e3158180cb8/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a0eccfb5da12db8aeeb889322bb705f0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a0eccfb5da12db8aeeb889322bb705f0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8555a3d0aecf05d159b0be25c64086ae/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/8555a3d0aecf05d159b0be25c64086ae/transformed/core-ktx-1.16.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4dd9a0048f1dce00659a44b092da5b11/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4dd9a0048f1dce00659a44b092da5b11/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.6.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/854c99e91263f575137d99ac3766d9e4/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/854c99e91263f575137d99ac3766d9e4/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/32005df6a6f0507951668f10b422c2e4/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/32005df6a6f0507951668f10b422c2e4/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b5781b1a6428a889b7dfece52dacc468/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b5781b1a6428a889b7dfece52dacc468/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/058604c827625834b03f3f0372f24cbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/058604c827625834b03f3f0372f24cbf/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/24ac2718a1ea9a3157453f26afde6d36/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/24ac2718a1ea9a3157453f26afde6d36/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/170b2e896bdb0c53a9ab60dd12bb7151/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/170b2e896bdb0c53a9ab60dd12bb7151/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b1b40e14d6a532a1dc334030c410a760/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b1b40e14d6a532a1dc334030c410a760/transformed/lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/decdcf5371846c64e940e11a30b664b8/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/decdcf5371846c64e940e11a30b664b8/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1c588c4a24c7404408db67bc45efa16a/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1c588c4a24c7404408db67bc45efa16a/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cf6547fd426290eba981417f956d1012/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cf6547fd426290eba981417f956d1012/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/dee05d16efb8eff8d38b846a5750d1ba/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/dee05d16efb8eff8d38b846a5750d1ba/transformed/lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/28539ee9acf24d97f841ddf19006dfde/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/28539ee9acf24d97f841ddf19006dfde/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/39a045cc1d166256702cac4fe41f9fa6/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/39a045cc1d166256702cac4fe41f9fa6/transformed/lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/6bfb9d09070cfcd862326f81f04b1d68/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/6bfb9d09070cfcd862326f81f04b1d68/transformed/lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82139d6b3e32d271910e4021e89a4729/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82139d6b3e32d271910e4021e89a4729/transformed/lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cc02ed3681471de988f6b55e9cebdfdb/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cc02ed3681471de988f6b55e9cebdfdb/transformed/savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ea3f3c1572846904415360a14a6f8c26/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ea3f3c1572846904415360a14a6f8c26/transformed/savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/feedbfeb57e7860b9ea394b130e75cc6/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/feedbfeb57e7860b9ea394b130e75cc6/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b3e300b22b2bb771e20cd18d19cc5946/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b3e300b22b2bb771e20cd18d19cc5946/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/71cf274b970eca27052402de3aa9f148/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/71cf274b970eca27052402de3aa9f148/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/84fbd39bbda6e7dd3ded00f239524bb9/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/84fbd39bbda6e7dd3ded00f239524bb9/transformed/lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82d4290e0bbba3116282438df45cfa8e/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82d4290e0bbba3116282438df45cfa8e/transformed/lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a883e49aabbc8a0e5d436b4c2345af96/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/a883e49aabbc8a0e5d436b4c2345af96/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/61ad4979fcd99ea3be56c3a3d7ed311b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/61ad4979fcd99ea3be56c3a3d7ed311b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfa2590c7144f54a74fd43df93872902/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cfa2590c7144f54a74fd43df93872902/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4335f680f53e46fd03169680f3b44b48/transformed/activity-ktx-1.12.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4335f680f53e46fd03169680f3b44b48/transformed/activity-ktx-1.12.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/435422afc9bdbcf86e9a10df3f5271e4/transformed/activity-1.12.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/435422afc9bdbcf86e9a10df3f5271e4/transformed/activity-1.12.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bad6035eaa66358f0121958fc5d1136e/transformed/activity-compose-1.12.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.12.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bad6035eaa66358f0121958fc5d1136e/transformed/activity-compose-1.12.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/31b01b9f52caf00979138cecd0edb08a/transformed/room-ktx-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/31b01b9f52caf00979138cecd0edb08a/transformed/room-ktx-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/458ce4fb15f96d53f76e99525d06576e/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/458ce4fb15f96d53f76e99525d06576e/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:6:5-44
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:6:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b384e92dd3e01851aeb0e7506daae18f/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/b384e92dd3e01851aeb0e7506daae18f/transformed/annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/462b138cb8a2d7acecf4376b66ef2cbb/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/462b138cb8a2d7acecf4376b66ef2cbb/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/74b5236d10dd212c927643b53a43a44e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/74b5236d10dd212c927643b53a43a44e/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/debfa0b5afa14b09968b7cb5b9260717/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/debfa0b5afa14b09968b7cb5b9260717/transformed/sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0956ed7c516e3ce0a0155e127e264b45/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0956ed7c516e3ce0a0155e127e264b45/transformed/sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1b75c40291c614407ebcb738490f350e/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/1b75c40291c614407ebcb738490f350e/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cd716b51c9d188d6fc91613f75387bac/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/cd716b51c9d188d6fc91613f75387bac/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bdf36297e91ae1fbb65fce5bb069bfdb/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bdf36297e91ae1fbb65fce5bb069bfdb/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82ad9b332a5ca1540a8e3d3eca2a52eb/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/82ad9b332a5ca1540a8e3d3eca2a52eb/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e81365bcb9b97700d3af6b102789ca6f/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e81365bcb9b97700d3af6b102789ca6f/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/ayan.karmakar/Downloads/EmployeeHub/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.10.2] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bde6451834f05f9a9c4ba9304251305d/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/ca61804d62c660238faab7112b14ae58/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:11:9-19:20
+MERGED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:11:9-19:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+MERGED from [androidx.startup:startup-runtime:1.2.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/bb8fe6169e87e28dcbb035918b977611/transformed/startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/0c98f6c9eed31e44ecb36b55ac51fc38/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+permission#com.example.employeehub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.employeehub.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/98385b020dcc53b30d690263ae77f1d4/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/9c12dfdaecf0b1d7d484ee5e5cdd64ce/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/2e1b8ff75d34338699489b94b1ed5b04/transformed/room-runtime/AndroidManifest.xml:25:13-74
+meta-data#okhttp3.internal.platform.PlatformInitializer
+ADDED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:16:13-18:52
+	android:value
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:18:17-49
+	android:name
+		ADDED from [com.squareup.okhttp3:okhttp-android:5.2.1] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/4f16240e9934f292a20156bc5373154f/transformed/okhttp-release/AndroidManifest.xml:17:17-77
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/ayan.karmakar/.gradle/caches/9.3.0/transforms/e37dd275af46cbbe3fcf3bbb6e9a47f4/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
