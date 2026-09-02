@@ -1,0 +1,1 @@
+Open this project in Android Studio and use the IDE's Gradle sync. If Android Studio asks to create/update the Gradle wrapper, accept it.
